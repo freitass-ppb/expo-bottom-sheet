@@ -4,10 +4,13 @@
   "main": "index.ts",
   "dependencies": {
     "@expo/ui": "^57.0.9",
+    "@gorhom/bottom-sheet": "^5.2.14",
     "expo": "~57.0.10",
     "expo-status-bar": "~57.0.1",
     "react": "19.2.3",
     "react-native": "0.86.2",
+    "react-native-gesture-handler": "~2.32.0",
+    "react-native-reanimated": "~4.5.1",
     "react-native-safe-area-context": "^5.8.1"
   },
   "devDependencies": {
@@ -18,7 +21,8 @@
     "start": "expo start",
     "android": "expo run:android",
     "ios": "expo run:ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "postinstall": "bash scripts/patch-expo-modules-jsi.sh"
   },
   "private": true
 }
